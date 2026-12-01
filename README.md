@@ -1,5 +1,9 @@
 # 土壤施肥計算與獨立驗證
 
+## 授權
+
+本專案採用 [MIT License](LICENSE)，著作權標示為 Copyright (c) 2026 EthanLLLE。
+
 v2 接收外部 SQL／RAG 核准規則，提供分期／全期 LP、替代肥料與最小違反量診斷，強制驗證原始－對偶憑證。只有必要檢查通過的原區間未取整解可取得 `prescription_authorized=true`；不等於田間效果已證明。舊格式仍僅供稽核。
 
 新版契約、發布條件與完整範例見 [MAIAGENT_INTEGRATION.md](MAIAGENT_INTEGRATION.md)。

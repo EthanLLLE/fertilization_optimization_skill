@@ -1,12 +1,16 @@
 {
   "files": [
     {
+      "path": "LICENSE",
+      "sha256": "d482d35136d5c3281f123807c31c2189eef1d7d716c3cc9c821ea59997a630a9"
+    },
+    {
       "path": "MAIAGENT_INTEGRATION.md",
       "sha256": "8e2d768551d0078fdbc354c01e65d2fe1b20188b51673aafe853c7230f04d952"
     },
     {
       "path": "README.md",
-      "sha256": "1618f00d383cce92669d6b65ca1956867743bdbd5018af5e1d9ea66146c752bd"
+      "sha256": "d8e1ac57a797256479f13df153be025d871d7b46c4466870a353500d819d8594"
     },
     {
       "path": "SKILL.md",
