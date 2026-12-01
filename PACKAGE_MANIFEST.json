@@ -1,0 +1,105 @@
+{
+  "files": [
+    {
+      "path": "MAIAGENT_INTEGRATION.md",
+      "sha256": "8e2d768551d0078fdbc354c01e65d2fe1b20188b51673aafe853c7230f04d952"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1618f00d383cce92669d6b65ca1956867743bdbd5018af5e1d9ea66146c752bd"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "68e91c172e6ffe7a3ae0c2e16d6a853fea94db5d548c97ac1d1ea77ae7efd034"
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "sha256": "71660d630ca90b1c604c81100c6c9a8472281088b20bf0d76a1474fa0e7b1a47"
+    },
+    {
+      "path": "examples/skill_v2_alternatives.json",
+      "sha256": "3ce9a68d8c63b604bb2e27d3f495d80c898c807cc7f2a233ac820fa279b6faf9"
+    },
+    {
+      "path": "examples/skill_v2_alternatives_result.json",
+      "sha256": "d084bf6627a275fc2cbe8d49d78dffafdde086f49979f773b40a7613fc097cfb"
+    },
+    {
+      "path": "examples/skill_v2_single.json",
+      "sha256": "bd7e0013ae06faaa406c9815fd383d850c7dfc4717393010ca7b2405e025666a"
+    },
+    {
+      "path": "examples/skill_v2_single_result.json",
+      "sha256": "6152cffb6b4ede5199c95703541b6cbb7102669115f082b197e5d198fb3c78ae"
+    },
+    {
+      "path": "references/soil_testing_standards.md",
+      "sha256": "e8bcc38c814df8eb20308bd85d1bd07c4dbce0bded794e656b27f2371b03f0c4"
+    },
+    {
+      "path": "references/taiwan_fertilizer_handbook_guide.md",
+      "sha256": "c956ca82d7debadc60f8f9440cec2a1930218d2e943f562230aa0f90327554e2"
+    },
+    {
+      "path": "requirements-validation.txt",
+      "sha256": "b44a4a5dafa85bf451a097811db0fb85fe17adedb317dfbcdc4bd5f33c37bed9"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "406c08f4e68d356a631c07c7a4b6828e16b714c05312fec53ccdefb3e4d61c34"
+    },
+    {
+      "path": "scripts/continuous_lp.py",
+      "sha256": "55fe566a796603ad5c6e4f7cd36ba44520c9583ee22df5ad668da58bf86e5274"
+    },
+    {
+      "path": "scripts/fertilizer_calculator.py",
+      "sha256": "212a09e70926427ec1c73ab406d90375c2734a9519ff535c70fd677df7ebd31d"
+    },
+    {
+      "path": "scripts/fertilizer_db.py",
+      "sha256": "1ea1e05a9a3fe0901d4e64601e7d3bc55f18213850d6f8d39849308812cb46d5"
+    },
+    {
+      "path": "scripts/optimization.py",
+      "sha256": "4e0c13972513c9a92a088bc839af898b1c7f5c0ccd76d785a859b6b482724c59"
+    },
+    {
+      "path": "scripts/primal_dual_validator.py",
+      "sha256": "ea370b14d1ebbe50319f4619c5121c6b25ce3b5fd50692f586c70c131c991c88"
+    },
+    {
+      "path": "scripts/skill_v2.py",
+      "sha256": "a84752f5b72b51ba8b1c1e106cc97deb0986e9f9031b928e80567308b5ff2126"
+    },
+    {
+      "path": "scripts/soil_matrix.py",
+      "sha256": "b782a3a29b406b3faa6080a47e85c8f8dd41d865f7b9b59da8f6a0c78dcd803f"
+    },
+    {
+      "path": "scripts/unit_converter.py",
+      "sha256": "1b00cb16d348a9f681a9ae5fc20065ac7809394f72eafad431d7e0024f572ef5"
+    },
+    {
+      "path": "scripts/validate_fertilizer.py",
+      "sha256": "d46e0be19e9dd1e4ff9bf29483642342ee69c56e3706183605a9d60416281671"
+    },
+    {
+      "path": "部署說明.md",
+      "sha256": "e03acd470b6bd7e3372164d2060aa3d26b62056fb29a9ca2c8f5ccc2cda67e1f"
+    }
+  ],
+  "local_smoke_checks": [
+    {
+      "example": "single",
+      "status": "OPTIMAL",
+      "verification": "NUMERICALLY_VERIFIED"
+    },
+    {
+      "example": "alternatives",
+      "status": "OPTIMAL",
+      "verification": "NUMERICALLY_VERIFIED"
+    }
+  ],
+  "platform_deployed": false
+}

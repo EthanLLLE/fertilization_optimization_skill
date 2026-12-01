@@ -1,0 +1,1340 @@
+{
+  "schema_version": "2.0",
+  "status": "OPTIMAL",
+  "crop_name": "TEST_CROP",
+  "area_ha": 2.0,
+  "prescription_authorized": true,
+  "authorization_scope": "Unrounded continuous solution under externally approved rules; no field-effect proof",
+  "used_alternatives": true,
+  "specified_attempt": {
+    "status": "INFEASIBLE",
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+    "model": {
+      "c": [
+        1.0
+      ],
+      "G": [
+        [
+          0.1
+        ],
+        [
+          -0.1
+        ],
+        [
+          0.1
+        ],
+        [
+          -0.1
+        ],
+        [
+          0.1
+        ],
+        [
+          -0.1
+        ]
+      ],
+      "h": [
+        10.0,
+        -10.0,
+        2.0,
+        -2.0,
+        5.0,
+        -5.0
+      ],
+      "variable_bounds": "nonnegative"
+    },
+    "verification": {
+      "status": "INCONCLUSIVE",
+      "reason": "No optimal certificate; infeasibility not independently certified"
+    }
+  },
+  "model": {
+    "B": [
+      [
+        0.1,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.1,
+        0.0,
+        0.2,
+        0.0
+      ],
+      [
+        0.1,
+        0.0,
+        0.0,
+        0.5
+      ]
+    ],
+    "L": [
+      10.0,
+      2.0,
+      5.0
+    ],
+    "U": [
+      10.0,
+      2.0,
+      5.0
+    ],
+    "variables": [
+      {
+        "stage": "early",
+        "product_id": "mix"
+      },
+      {
+        "stage": "early",
+        "product_id": "N"
+      },
+      {
+        "stage": "early",
+        "product_id": "P"
+      },
+      {
+        "stage": "early",
+        "product_id": "K"
+      }
+    ],
+    "credits": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rules": [
+      {
+        "rule_id": "rn",
+        "version": "test",
+        "crop_name": "TEST_CROP",
+        "period": "cycle",
+        "stage": "early",
+        "nutrient": "n",
+        "lower": 10,
+        "upper": 10,
+        "unit": "kg/ha",
+        "conditions": {},
+        "source": {
+          "document": "SYNTHETIC TEST ONLY",
+          "page": 1,
+          "table": "1"
+        },
+        "approval": {
+          "status": "APPROVED",
+          "reviewer": "test",
+          "record_id": "test"
+        },
+        "independent_of_soil": true
+      },
+      {
+        "rule_id": "rp2o5",
+        "version": "test",
+        "crop_name": "TEST_CROP",
+        "period": "cycle",
+        "stage": "early",
+        "nutrient": "p2o5",
+        "lower": 2,
+        "upper": 2,
+        "unit": "kg/ha",
+        "conditions": {},
+        "source": {
+          "document": "SYNTHETIC TEST ONLY",
+          "page": 1,
+          "table": "1"
+        },
+        "approval": {
+          "status": "APPROVED",
+          "reviewer": "test",
+          "record_id": "test"
+        },
+        "independent_of_soil": true
+      },
+      {
+        "rule_id": "rk2o",
+        "version": "test",
+        "crop_name": "TEST_CROP",
+        "period": "cycle",
+        "stage": "early",
+        "nutrient": "k2o",
+        "lower": 5,
+        "upper": 5,
+        "unit": "kg/ha",
+        "conditions": {},
+        "source": {
+          "document": "SYNTHETIC TEST ONLY",
+          "page": 1,
+          "table": "1"
+        },
+        "approval": {
+          "status": "APPROVED",
+          "reviewer": "test",
+          "record_id": "test"
+        },
+        "independent_of_soil": true
+      }
+    ],
+    "products": [
+      {
+        "product_id": "mix",
+        "name": "synthetic-mix",
+        "n": 0.1,
+        "p2o5": 0.1,
+        "k2o": 0.1,
+        "basis": "mass_fraction",
+        "source": "SYNTHETIC TEST ONLY"
+      },
+      {
+        "product_id": "N",
+        "name": "N",
+        "n": 0.5,
+        "p2o5": 0.0,
+        "k2o": 0.0,
+        "basis": "mass_fraction",
+        "source": "synthetic label"
+      },
+      {
+        "product_id": "P",
+        "name": "P",
+        "n": 0.0,
+        "p2o5": 0.2,
+        "k2o": 0.0,
+        "basis": "mass_fraction",
+        "source": "synthetic label"
+      },
+      {
+        "product_id": "K",
+        "name": "K",
+        "n": 0.0,
+        "p2o5": 0.0,
+        "k2o": 0.5,
+        "basis": "mass_fraction",
+        "source": "synthetic label"
+      }
+    ]
+  },
+  "solution": {
+    "status": "OPTIMAL",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "model": {
+      "c": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "G": [
+        [
+          0.1,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          -0.1,
+          -0.5,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.2,
+          0.0
+        ],
+        [
+          -0.1,
+          -0.0,
+          -0.2,
+          -0.0
+        ],
+        [
+          0.1,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          -0.1,
+          -0.0,
+          -0.0,
+          -0.5
+        ]
+      ],
+      "h": [
+        10.0,
+        -10.0,
+        2.0,
+        -2.0,
+        5.0,
+        -5.0
+      ],
+      "variable_bounds": "nonnegative"
+    },
+    "verification": {
+      "formal_proof": false,
+      "solver_status": "OPTIMAL",
+      "tolerances": {
+        "absolute": 1e-07,
+        "relative": 1e-09
+      },
+      "status": "NUMERICALLY_VERIFIED",
+      "checks": {
+        "primal_feasibility": true,
+        "dual_feasibility": true,
+        "duality_gap": true,
+        "complementary_slackness": true
+      },
+      "primal_objective": 40.0,
+      "dual_objective": 40.0,
+      "duality_gap": 0.0,
+      "objective_tolerance": 1.3999999999999998e-07,
+      "row_tolerances": [
+        1.0999999999999999e-07,
+        1.0999999999999999e-07,
+        1.02e-07,
+        1.02e-07,
+        1.05e-07,
+        1.05e-07
+      ],
+      "dual_tolerances": [
+        1.0099999999999999e-07,
+        1.0099999999999999e-07,
+        1.0099999999999999e-07,
+        1.0099999999999999e-07
+      ],
+      "max_primal_violation": 0,
+      "max_dual_violation": 0,
+      "complementarity_products": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "activity": [
+        10.0,
+        -10.0,
+        2.0,
+        -2.0,
+        5.0,
+        -5.0
+      ],
+      "reduced_costs": [
+        0.09999999999999998,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "x": [
+      0.0,
+      20.0,
+      10.0,
+      10.0
+    ],
+    "objective": 40.0,
+    "certificate": {
+      "multipliers": [
+        0.0,
+        2.0,
+        0.0,
+        5.0,
+        0.0,
+        2.0
+      ]
+    },
+    "products": [
+      {
+        "stage": "early",
+        "product_id": "mix",
+        "kg_per_ha": 0.0,
+        "kg_field": 0.0,
+        "display_kg_field": 0.0
+      },
+      {
+        "stage": "early",
+        "product_id": "N",
+        "kg_per_ha": 20.0,
+        "kg_field": 40.0,
+        "display_kg_field": 40.0
+      },
+      {
+        "stage": "early",
+        "product_id": "P",
+        "kg_per_ha": 10.0,
+        "kg_field": 20.0,
+        "display_kg_field": 20.0
+      },
+      {
+        "stage": "early",
+        "product_id": "K",
+        "kg_per_ha": 10.0,
+        "kg_field": 20.0,
+        "display_kg_field": 20.0
+      }
+    ],
+    "objective_kg_per_ha": 40.0,
+    "objective_kg_field": 80.0,
+    "balances": [
+      {
+        "rule_id": "rn",
+        "stage": "early",
+        "nutrient": "n",
+        "lower": 10,
+        "upper": 10,
+        "credited": 0.0,
+        "new_supply": 10.0,
+        "total_supply": 10.0,
+        "shortfall": 0,
+        "excess": 0
+      },
+      {
+        "rule_id": "rp2o5",
+        "stage": "early",
+        "nutrient": "p2o5",
+        "lower": 2,
+        "upper": 2,
+        "credited": 0.0,
+        "new_supply": 2.0,
+        "total_supply": 2.0,
+        "shortfall": 0,
+        "excess": 0
+      },
+      {
+        "rule_id": "rk2o",
+        "stage": "early",
+        "nutrient": "k2o",
+        "lower": 5,
+        "upper": 5,
+        "credited": 0.0,
+        "new_supply": 5.0,
+        "total_supply": 5.0,
+        "shortfall": 0,
+        "excess": 0
+      }
+    ],
+    "rounded_display_feasible": true,
+    "display_warning": null
+  },
+  "diagnostic": {
+    "status": "RELAXED_DIAGNOSTIC",
+    "prescription_authorized": false,
+    "minimum_violation": 8.0,
+    "warning": "不符合原推薦區間，禁止當作合格處方。限制偏差總和不是農藝風險或不重複養分損失。",
+    "phase_one": {
+      "status": "OPTIMAL",
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "model": {
+        "c": [
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "G": [
+          [
+            0.1,
+            0.0,
+            -1,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.1,
+            -1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            -1,
+            0.0,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0,
+            0.0,
+            -1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1
+          ],
+          [
+            -0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1,
+            0.0
+          ]
+        ],
+        "h": [
+          10.0,
+          -10.0,
+          2.0,
+          -2.0,
+          5.0,
+          -5.0
+        ],
+        "variable_bounds": "nonnegative"
+      },
+      "verification": {
+        "formal_proof": false,
+        "solver_status": "OPTIMAL",
+        "tolerances": {
+          "absolute": 1e-07,
+          "relative": 1e-09
+        },
+        "status": "NUMERICALLY_VERIFIED",
+        "checks": {
+          "primal_feasibility": true,
+          "dual_feasibility": true,
+          "duality_gap": true,
+          "complementary_slackness": true
+        },
+        "primal_objective": 8.0,
+        "dual_objective": 8.0,
+        "duality_gap": 0.0,
+        "objective_tolerance": 1.08e-07,
+        "row_tolerances": [
+          1.0999999999999999e-07,
+          1.0999999999999999e-07,
+          1.02e-07,
+          1.05e-07,
+          1.05e-07,
+          1.05e-07
+        ],
+        "dual_tolerances": [
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07
+        ],
+        "max_primal_violation": 0,
+        "max_dual_violation": 0,
+        "complementarity_products": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "activity": [
+          5.0,
+          -10.0,
+          2.0,
+          -5.0,
+          5.0,
+          -5.0
+        ],
+        "reduced_costs": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "x": [
+        50.0,
+        5.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0
+      ],
+      "objective": 8.0,
+      "certificate": {
+        "multipliers": [
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "phase_two": {
+      "status": "OPTIMAL",
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "model": {
+        "c": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "G": [
+          [
+            0.1,
+            0.0,
+            -1,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.1,
+            -1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            -1,
+            0.0,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0,
+            0.0,
+            -1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1
+          ],
+          [
+            -0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            -0.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ]
+        ],
+        "h": [
+          10.0,
+          -10.0,
+          2.0,
+          -2.0,
+          5.0,
+          -5.0,
+          8.0,
+          -8.0
+        ],
+        "variable_bounds": "nonnegative"
+      },
+      "verification": {
+        "formal_proof": false,
+        "solver_status": "OPTIMAL",
+        "tolerances": {
+          "absolute": 1e-07,
+          "relative": 1e-09
+        },
+        "status": "NUMERICALLY_VERIFIED",
+        "checks": {
+          "primal_feasibility": true,
+          "dual_feasibility": true,
+          "duality_gap": true,
+          "complementary_slackness": true
+        },
+        "primal_objective": 50.0,
+        "dual_objective": 50.0,
+        "duality_gap": 0.0,
+        "objective_tolerance": 1.5e-07,
+        "row_tolerances": [
+          1.0999999999999999e-07,
+          1.0999999999999999e-07,
+          1.02e-07,
+          1.05e-07,
+          1.05e-07,
+          1.05e-07,
+          1.08e-07,
+          1.08e-07
+        ],
+        "dual_tolerances": [
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07
+        ],
+        "max_primal_violation": 0,
+        "max_dual_violation": 0,
+        "complementarity_products": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "activity": [
+          5.0,
+          -10.0,
+          2.0,
+          -5.0,
+          5.0,
+          -5.0,
+          8.0,
+          -8.0
+        ],
+        "reduced_costs": [
+          0.0,
+          0.0,
+          10.0,
+          10.0,
+          0.0,
+          0.0,
+          10.0
+        ]
+      },
+      "x": [
+        50.0,
+        5.0,
+        0.0,
+        0.0,
+        3.0,
+        -0.0,
+        0.0
+      ],
+      "objective": 50.0,
+      "certificate": {
+        "multipliers": [
+          0.0,
+          10.0,
+          10.0,
+          0.0,
+          0.0,
+          10.0,
+          10.0,
+          0.0
+        ]
+      }
+    },
+    "verification": {
+      "phase_one": {
+        "formal_proof": false,
+        "solver_status": "OPTIMAL",
+        "tolerances": {
+          "absolute": 1e-07,
+          "relative": 1e-09
+        },
+        "status": "NUMERICALLY_VERIFIED",
+        "checks": {
+          "primal_feasibility": true,
+          "dual_feasibility": true,
+          "duality_gap": true,
+          "complementary_slackness": true
+        },
+        "primal_objective": 8.0,
+        "dual_objective": 8.0,
+        "duality_gap": 0.0,
+        "objective_tolerance": 1.08e-07,
+        "row_tolerances": [
+          1.0999999999999999e-07,
+          1.0999999999999999e-07,
+          1.02e-07,
+          1.05e-07,
+          1.05e-07,
+          1.05e-07
+        ],
+        "dual_tolerances": [
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07
+        ],
+        "max_primal_violation": 0,
+        "max_dual_violation": 0,
+        "complementarity_products": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "activity": [
+          5.0,
+          -10.0,
+          2.0,
+          -5.0,
+          5.0,
+          -5.0
+        ],
+        "reduced_costs": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "phase_two": {
+        "formal_proof": false,
+        "solver_status": "OPTIMAL",
+        "tolerances": {
+          "absolute": 1e-07,
+          "relative": 1e-09
+        },
+        "status": "NUMERICALLY_VERIFIED",
+        "checks": {
+          "primal_feasibility": true,
+          "dual_feasibility": true,
+          "duality_gap": true,
+          "complementary_slackness": true
+        },
+        "primal_objective": 50.0,
+        "dual_objective": 50.0,
+        "duality_gap": 0.0,
+        "objective_tolerance": 1.5e-07,
+        "row_tolerances": [
+          1.0999999999999999e-07,
+          1.0999999999999999e-07,
+          1.02e-07,
+          1.05e-07,
+          1.05e-07,
+          1.05e-07,
+          1.08e-07,
+          1.08e-07
+        ],
+        "dual_tolerances": [
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07
+        ],
+        "max_primal_violation": 0,
+        "max_dual_violation": 0,
+        "complementarity_products": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "activity": [
+          5.0,
+          -10.0,
+          2.0,
+          -5.0,
+          5.0,
+          -5.0,
+          8.0,
+          -8.0
+        ],
+        "reduced_costs": [
+          0.0,
+          0.0,
+          10.0,
+          10.0,
+          0.0,
+          0.0,
+          10.0
+        ]
+      }
+    },
+    "solution": {
+      "status": "OPTIMAL",
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "model": {
+        "c": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "G": [
+          [
+            0.1,
+            0.0,
+            -1,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.1,
+            -1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            -1,
+            0.0,
+            0.0
+          ],
+          [
+            -0.1,
+            0.0,
+            0.0,
+            -1,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1
+          ],
+          [
+            -0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            -0.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ]
+        ],
+        "h": [
+          10.0,
+          -10.0,
+          2.0,
+          -2.0,
+          5.0,
+          -5.0,
+          8.0,
+          -8.0
+        ],
+        "variable_bounds": "nonnegative"
+      },
+      "verification": {
+        "formal_proof": false,
+        "solver_status": "OPTIMAL",
+        "tolerances": {
+          "absolute": 1e-07,
+          "relative": 1e-09
+        },
+        "status": "NUMERICALLY_VERIFIED",
+        "checks": {
+          "primal_feasibility": true,
+          "dual_feasibility": true,
+          "duality_gap": true,
+          "complementary_slackness": true
+        },
+        "primal_objective": 50.0,
+        "dual_objective": 50.0,
+        "duality_gap": 0.0,
+        "objective_tolerance": 1.5e-07,
+        "row_tolerances": [
+          1.0999999999999999e-07,
+          1.0999999999999999e-07,
+          1.02e-07,
+          1.05e-07,
+          1.05e-07,
+          1.05e-07,
+          1.08e-07,
+          1.08e-07
+        ],
+        "dual_tolerances": [
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07,
+          1.0099999999999999e-07
+        ],
+        "max_primal_violation": 0,
+        "max_dual_violation": 0,
+        "complementarity_products": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "activity": [
+          5.0,
+          -10.0,
+          2.0,
+          -5.0,
+          5.0,
+          -5.0,
+          8.0,
+          -8.0
+        ],
+        "reduced_costs": [
+          0.0,
+          0.0,
+          10.0,
+          10.0,
+          0.0,
+          0.0,
+          10.0
+        ]
+      },
+      "x": [
+        50.0,
+        5.0,
+        0.0,
+        0.0,
+        3.0,
+        -0.0,
+        0.0
+      ],
+      "objective": 50.0,
+      "certificate": {
+        "multipliers": [
+          0.0,
+          10.0,
+          10.0,
+          0.0,
+          0.0,
+          10.0,
+          10.0,
+          0.0
+        ]
+      },
+      "products": [
+        {
+          "stage": "early",
+          "product_id": "mix",
+          "kg_per_ha": 50.0,
+          "kg_field": 100.0,
+          "display_kg_field": 100.0
+        }
+      ],
+      "objective_kg_per_ha": 50.0,
+      "objective_kg_field": 100.0,
+      "balances": [
+        {
+          "rule_id": "rn",
+          "stage": "early",
+          "nutrient": "n",
+          "lower": 10,
+          "upper": 10,
+          "credited": 0.0,
+          "new_supply": 5.0,
+          "total_supply": 5.0,
+          "shortfall": 5.0,
+          "excess": 0
+        },
+        {
+          "rule_id": "rp2o5",
+          "stage": "early",
+          "nutrient": "p2o5",
+          "lower": 2,
+          "upper": 2,
+          "credited": 0.0,
+          "new_supply": 5.0,
+          "total_supply": 5.0,
+          "shortfall": 0,
+          "excess": 3.0
+        },
+        {
+          "rule_id": "rk2o",
+          "stage": "early",
+          "nutrient": "k2o",
+          "lower": 5,
+          "upper": 5,
+          "credited": 0.0,
+          "new_supply": 5.0,
+          "total_supply": 5.0,
+          "shortfall": 0,
+          "excess": 0
+        }
+      ],
+      "rounded_display_feasible": false,
+      "display_warning": "三位小數展示值不符合原限制；不得以展示值替代未取整解。"
+    }
+  },
+  "validation": {
+    "evidence": {
+      "status": "PASS",
+      "basis": "External approval supplied by trusted MaiAgent boundary; not independently authenticated or rechecked against handbook",
+      "rules": [
+        {
+          "rule_id": "rn",
+          "version": "test",
+          "crop_name": "TEST_CROP",
+          "period": "cycle",
+          "stage": "early",
+          "nutrient": "n",
+          "lower": 10,
+          "upper": 10,
+          "unit": "kg/ha",
+          "conditions": {},
+          "source": {
+            "document": "SYNTHETIC TEST ONLY",
+            "page": 1,
+            "table": "1"
+          },
+          "approval": {
+            "status": "APPROVED",
+            "reviewer": "test",
+            "record_id": "test"
+          },
+          "independent_of_soil": true
+        },
+        {
+          "rule_id": "rp2o5",
+          "version": "test",
+          "crop_name": "TEST_CROP",
+          "period": "cycle",
+          "stage": "early",
+          "nutrient": "p2o5",
+          "lower": 2,
+          "upper": 2,
+          "unit": "kg/ha",
+          "conditions": {},
+          "source": {
+            "document": "SYNTHETIC TEST ONLY",
+            "page": 1,
+            "table": "1"
+          },
+          "approval": {
+            "status": "APPROVED",
+            "reviewer": "test",
+            "record_id": "test"
+          },
+          "independent_of_soil": true
+        },
+        {
+          "rule_id": "rk2o",
+          "version": "test",
+          "crop_name": "TEST_CROP",
+          "period": "cycle",
+          "stage": "early",
+          "nutrient": "k2o",
+          "lower": 5,
+          "upper": 5,
+          "unit": "kg/ha",
+          "conditions": {},
+          "source": {
+            "document": "SYNTHETIC TEST ONLY",
+            "page": 1,
+            "table": "1"
+          },
+          "approval": {
+            "status": "APPROVED",
+            "reviewer": "test",
+            "record_id": "test"
+          },
+          "independent_of_soil": true
+        }
+      ],
+      "warnings": []
+    },
+    "model": {
+      "status": "PASS",
+      "errors": [],
+      "area_ha": 2.0
+    },
+    "solution": {
+      "formal_proof": false,
+      "solver_status": "OPTIMAL",
+      "tolerances": {
+        "absolute": 1e-07,
+        "relative": 1e-09
+      },
+      "status": "NUMERICALLY_VERIFIED",
+      "checks": {
+        "primal_feasibility": true,
+        "dual_feasibility": true,
+        "duality_gap": true,
+        "complementary_slackness": true
+      },
+      "primal_objective": 40.0,
+      "dual_objective": 40.0,
+      "duality_gap": 0.0,
+      "objective_tolerance": 1.3999999999999998e-07,
+      "row_tolerances": [
+        1.0999999999999999e-07,
+        1.0999999999999999e-07,
+        1.02e-07,
+        1.02e-07,
+        1.05e-07,
+        1.05e-07
+      ],
+      "dual_tolerances": [
+        1.0099999999999999e-07,
+        1.0099999999999999e-07,
+        1.0099999999999999e-07,
+        1.0099999999999999e-07
+      ],
+      "max_primal_violation": 0,
+      "max_dual_violation": 0,
+      "complementarity_products": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "activity": [
+        10.0,
+        -10.0,
+        2.0,
+        -2.0,
+        5.0,
+        -5.0
+      ],
+      "reduced_costs": [
+        0.09999999999999998,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "markdown_report": "# 施肥計算\n\n狀態：OPTIMAL；原區間處方通過：True\n\n|期別|產品|kg/ha（未取整）|全田 kg（未取整）|\n|---|---|---:|---:|\n|early|mix|0.0|0.0|\n|early|N|20.0|40.0|\n|early|P|10.0|20.0|\n|early|K|10.0|20.0|\n\n驗證、來源及限制詳見 JSON validation/model；數學最適不證明田間效果。\n\n存在最小違反量診斷，僅供比較，禁止當作合格處方。詳見 JSON diagnostic。\n"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0",
+  "crop_name": "TEST_CROP",
+  "area": {
+    "value": 2,
+    "unit": "ha"
+  },
+  "period": "cycle",
+  "stages": [
+    "early"
+  ],
+  "conditions": {},
+  "rules": [
+    {
+      "rule_id": "rn",
+      "version": "test",
+      "crop_name": "TEST_CROP",
+      "period": "cycle",
+      "stage": "early",
+      "nutrient": "n",
+      "lower": 10,
+      "upper": 10,
+      "unit": "kg/ha",
+      "conditions": {},
+      "source": {
+        "document": "SYNTHETIC TEST ONLY",
+        "page": 1,
+        "table": "1"
+      },
+      "approval": {
+        "status": "APPROVED",
+        "reviewer": "test",
+        "record_id": "test"
+      },
+      "independent_of_soil": true
+    },
+    {
+      "rule_id": "rp2o5",
+      "version": "test",
+      "crop_name": "TEST_CROP",
+      "period": "cycle",
+      "stage": "early",
+      "nutrient": "p2o5",
+      "lower": 2,
+      "upper": 2,
+      "unit": "kg/ha",
+      "conditions": {},
+      "source": {
+        "document": "SYNTHETIC TEST ONLY",
+        "page": 1,
+        "table": "1"
+      },
+      "approval": {
+        "status": "APPROVED",
+        "reviewer": "test",
+        "record_id": "test"
+      },
+      "independent_of_soil": true
+    },
+    {
+      "rule_id": "rk2o",
+      "version": "test",
+      "crop_name": "TEST_CROP",
+      "period": "cycle",
+      "stage": "early",
+      "nutrient": "k2o",
+      "lower": 5,
+      "upper": 5,
+      "unit": "kg/ha",
+      "conditions": {},
+      "source": {
+        "document": "SYNTHETIC TEST ONLY",
+        "page": 1,
+        "table": "1"
+      },
+      "approval": {
+        "status": "APPROVED",
+        "reviewer": "test",
+        "record_id": "test"
+      },
+      "independent_of_soil": true
+    }
+  ],
+  "products": [
+    {
+      "product_id": "mix",
+      "name": "synthetic-mix",
+      "n": 0.1,
+      "p2o5": 0.1,
+      "k2o": 0.1,
+      "basis": "mass_fraction",
+      "source": "SYNTHETIC TEST ONLY"
+    }
+  ],
+  "alternative_products": [
+    {
+      "product_id": "N",
+      "name": "N",
+      "n": 0.5,
+      "p2o5": 0.0,
+      "k2o": 0.0,
+      "basis": "mass_fraction",
+      "source": "synthetic label"
+    },
+    {
+      "product_id": "P",
+      "name": "P",
+      "n": 0.0,
+      "p2o5": 0.2,
+      "k2o": 0.0,
+      "basis": "mass_fraction",
+      "source": "synthetic label"
+    },
+    {
+      "product_id": "K",
+      "name": "K",
+      "n": 0.0,
+      "p2o5": 0.0,
+      "k2o": 0.5,
+      "basis": "mass_fraction",
+      "source": "synthetic label"
+    }
+  ]
+}
